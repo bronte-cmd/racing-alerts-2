@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Racing Alerts</title>
+  <style>
+    :root {
+      --bg: #12141d;
+      --panel: #1a1d27;
+      --panel-2: #202432;
+      --text: #f4f6fb;
+      --muted: #a6afc3;
+      --accent: #23c16b;
+      --accent-soft: rgba(35,193,107,0.16);
+      --border: rgba(255,255,255,0.08);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Inter, Arial, sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at top right, rgba(35,193,107,0.14), transparent 25%),
+        radial-gradient(circle at bottom left, rgba(49,81,255,0.10), transparent 22%),
+        linear-gradient(180deg, #0f1117 0%, #12141d 100%);
+    }
+    .wrap {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 24px;
+    }
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 28px;
+      gap: 12px;
+    }
+    .logo {
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      font-size: 20px;
+    }
+    .status {
+      border: 1px solid var(--border);
+      background: rgba(255,255,255,0.04);
+      color: var(--muted);
+      padding: 10px 14px;
+      border-radius: 999px;
+      font-size: 14px;
+    }
+    .hero {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 24px;
+      margin-bottom: 24px;
+    }
+    .card {
+      background: linear-gradient(180deg, rgba(255,255,255,0.04), rgba(255,255,255,0.02));
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 28px;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.28);
+    }
+    h1 {
+      margin: 0 0 14px;
+      font-size: 48px;
+      line-height: 1.02;
+    }
+    h3 {
+      margin: 0 0 10px;
+      font-size: 22px;
+    }
+    p {
+      color: var(--muted);
+      font-size: 18px;
+      line-height: 1.6;
+      margin: 0 0 22px;
+    }
+    .panel-title {
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 14px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+    .actions {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 24px;
+    }
+    .cta, .ghost {
+      display: inline-block;
+      padding: 14px 18px;
+      border-radius: 14px;
+      text-decoration: none;
+      font-weight: 700;
+    }
+    .cta {
+      background: var(--accent);
+      color: #08150d;
+    }
+    .ghost {
+      border: 1px solid var(--border);
+      color: var(--text);
+    }
+    .chips, .list, .grid {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .chip {
+      padding: 12px 16px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: rgba(255,255,255,0.04);
+      font-size: 14px;
+    }
+    .chip.active {
+      background: var(--accent-soft);
+      color: #d8ffe8;
+      border-color: rgba(35,193,107,0.4);
+    }
+    .list {
+      display: grid;
+      gap: 12px;
+    }
+    .row {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 14px 16px;
+      border-radius: 16px;
+      background: var(--panel-2);
+      border: 1px solid var(--border);
+    }
+    .row strong { display: block; margin-bottom: 4px; }
+    .sub { color: var(--muted); font-size: 14px; }
+    .odds {
+      color: #9ff0bf;
+      font-weight: 800;
+      font-size: 18px;
+      white-space: nowrap;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+    .mini { min-height: 170px; }
+    @media (max-width: 900px) {
+      .hero, .grid { grid-template-columns: 1fr; }
+      h1 { font-size: 36px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="nav">
+      <div class="logo">Racing Alerts</div>
+      <div class="status">Static shell ready for Hostinger</div>
+    </div>
+
+    <div class="hero">
+      <div class="card">
+        <div class="panel-title">Australian racing alerts</div>
+        <h1>Create custom betting alerts across all three codes.</h1>
+        <p>
+          A self-hosted platform for Thoroughbreds, Harness and Greyhounds with user accounts,
+          personal rules, notification delivery, and theme selection.
+        </p>
+        <div class="actions">
+          <a class="cta" href="#">Create first alert</a>
+          <a class="ghost" href="#">View sample dashboard</a>
+        </div>
+        <div class="chips">
+          <div class="chip active">Thoroughbreds</div>
+          <div class="chip">Harness</div>
+          <div class="chip">Greyhounds</div>
+          <div class="chip">Theme: Racing Dark</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="panel-title">Sample qualifiers</div>
+        <div class="list">
+          <div class="row">
+            <div>
+              <strong>Example Runner A</strong>
+              <div class="sub">Randwick R5 · Last-start favourite beaten</div>
+            </div>
+            <div class="odds">6.50</div>
+          </div>
+          <div class="row">
+            <div>
+              <strong>Example Runner B</strong>
+              <div class="sub">Albion Park R7 · Odds drift watch</div>
+            </div>
+            <div class="odds">5.80</div>
+          </div>
+          <div class="row">
+            <div>
+              <strong>Example Runner C</strong>
+              <div class="sub">The Meadows R9 · Custom user rule</div>
+            </div>
+            <div class="odds">7.20</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid">
+      <div class="card mini">
+        <div class="panel-title">Accounts</div>
+        <h3>Minimal sign-up flow</h3>
+        <p style="font-size:16px;">Users can create accounts with minimal friction and manage their own alerts and themes.</p>
+      </div>
+      <div class="card mini">
+        <div class="panel-title">Data source</div>
+        <h3>Scraper first, API later</h3>
+        <p style="font-size:16px;">The data layer starts with scraping but is designed to switch to an official provider later.</p>
+      </div>
+      <div class="card mini">
+        <div class="panel-title">Themes</div>
+        <h3>User-selectable design modes</h3>
+        <p style="font-size:16px;">Launch with Racing Dark, Clean Slate, and Classic Green as the first theme set.</p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
